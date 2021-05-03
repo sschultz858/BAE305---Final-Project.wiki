@@ -61,4 +61,5 @@ Throughout these tests the data from the lidar can be monitored and recorded to 
    - The test dummy was positioned first at the 2 meter mark followed by the 1 meter mark. For each distance, the angle that had the shortest distance associated was used for 2 more trials with the same conditions. For example, if from 350 to 10, the closest distance was 1.01 meters at angle 358, angle 358 was used as reference for the following two trials. Distance values and danger detection output were recorded. The same procedure was carried out for each condition in the following order: test dummy in bright light, aluminum foil, test dummy in dim light (turned off all lights in the room with only the light from the projector present), mirror, test dummy with mist.
        - A note about the mirror: the mirror was on a hinge in the center. For testing, it was closely approximated to be perpendicular to the path of the laser.
 
+##Design Decision Discussion
 
