@@ -1,3 +1,32 @@
-# Welcome to the BAE305---Final-Project wiki!
+# BAE305 Final Project - Autonomous Safety System: Determining Various Limitations of lidar Sensors
+Lindsey Campbell, John Mann, Samantha Schultz, Ben Shacklett
+
+## Summary
+With an increasing popularity in autonomous machines (cars, drones, lawnmowers, vacuums, etc. …), it is crucial for us as engineers to understand how the safety systems of this technology work. Sensors act as the eyes and ears for the machines, so knowing the limitations and primary functions of the most common sensors has a lot of utility when designing such systems.
+
+We set out to test the limitations and accuracy of a lidar sensor. As a simplified explanation: the lidar spins constantly, emitting a laser (invisible to the human eye) which is reflected off surfaces and received by a light-sensitive portion of the sensor. Depending on coding, a map will be generated of the room, consisting of small dots that represent the different points that were received. In our code, there were 360 data points collected with each rotation, one for each degree. Thus, there were 360 points displayed, each with a distance assigned to it for each rotation of the sensor.
+
+We tested the sensor in varying conditions (low light, bright light, mist) and with varying target materials (dummy standard for autonomous vehicle safety systems: heavy plastic, aluminum foil, a mirror). All different target materials were tested in bright light conditions. The sensor had extremely accurate readings for all variances, typically within .03 meters of the true distance, with spotty exceptions for the aluminum foil and mirror. The foil had an error of more than .03 meters at times, while the mirror had errors roughly 2 times the true distance.
+
+Overall, the system was accurate, never indicating a clear danger zone when there was something within 1.5 meters. Exceptions to the accuracy were erratic at best, and uncommon. A lidar sensor will perform well as long as the targets aren’t extremely reflective and are level with the laser.
+
+## Design
+### Materials:
+- RaspberryPi
+- Computer monitor 
+- Lidar device driver
+- Lidar
+- Keyboard and Mouse
+- Cables/wires
+
+### Setting Up the RaspberryPi:
+Plug the RaspberryPi into power and connect it to the monitor, mouse and keyboard using an HDMI cable and USB cables respectively. Once the RaspberryPi is booted up, let it check for any updates it may need and install those accordingly. Once the RaspberryPi is up to date, open the IDLE programming tool on the Pi. The code provided can be copied and pasted or manually typed to change how or what the lidar will output. At this stage, the lidar device driver can be plugged into the RaspberryPi using the micro USB cable. Once the driver is plugged in, the power light should be displayed on the driver. From here, the lidar’s ribbon connection can be used to connect the lidar to its driver. Once the lidar is connected, it will automatically start running. However, no data will be gathered or output until a program is run on the RaspberryPi. From here, all connection in the wiring schematic should be complete. The program which was either typed or pasted into the IDLE on the Raspberry Pi can now be run and the lidar will gather the desired data and output it to the monitor.
+
+### Assembling Test Dummy/Target:
+During the assembly process of the test dummy there are some important things to note. This test was designed to model an adult human in a seated position. For this specific test a human sized/shaped test dummy was used.
+
+<img src="https://github.com/sschultz858/BAE305---Final-Project/blob/65f1dc3365f63e79cacdeb90b3f4db1a5a9544e7/TestDummyPic.jpg" width="300">
+
+For any other desired tests personal design and research must be conducted. To assemble the human-like test dummy, some measurements to note: an average human torso length is approximately 19", the average height and width of a human head is approximately 8.5” and 6.5” respectively. Many materials can work to model the torso and head. It was found that the construction seen in the image above could be used to fit the criteria for these measurements. Once the desired size and shape of the test dummy is completed, different testing scenarios can be designed to recorded how the sensor reacts. For this example, scenarios such as bright light, dim light, light rain, slightly reflective clothing , and super reflective clothing were tested. Daylight and night can be tested using either outdoor conditions or indoor conditions - by turning lights on or off. Light rain is recommended to be tested indoors in a controlled environment since the equipment is not weather resistant. Light rain can be resembled by misting water droplets into the path of the laser from the lidar. For the slightly reflective and super reflective clothing tests, items like aluminum foil and mirrors can be placed on the side of the test dummy which is facing the Lidar. Throughout these tests the data from the lidar can be monitored and recorded to show how the lidar reacted to the testing scenarios. 
 
 ![](https://github.com/sschultz858/BAE305---Final-Project/blob/main/BAE305_ProjectCircuitDrawing.png)
