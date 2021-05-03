@@ -13,21 +13,28 @@ Overall, the system was accurate, never indicating a clear danger zone when ther
 ## Design
 ### Materials:
 - RaspberryPi
+  - Model: RaspberryPi4
 - Computer monitor 
 - Lidar device driver
 - Lidar
+  - Model: RPLIDAR A1M8
 - Keyboard and Mouse
 - Cables/wires
+- Trolley
 
 ### Setting Up the RaspberryPi:
-Plug the RaspberryPi into power and connect it to the monitor, mouse and keyboard using an HDMI cable and USB cables respectively. Once the RaspberryPi is booted up, let it check for any updates it may need and install those accordingly. Once the RaspberryPi is up to date, open the IDLE programming tool on the Pi. The code provided can be copied and pasted or manually typed to change how or what the lidar will output. At this stage, the lidar device driver can be plugged into the RaspberryPi using the micro USB cable. Once the driver is plugged in, the power light should be displayed on the driver. From here, the lidar’s ribbon connection can be used to connect the lidar to its driver. Once the lidar is connected, it will automatically start running. However, no data will be gathered or output until a program is run on the RaspberryPi. From here, all connection in the wiring schematic should be complete. The program which was either typed or pasted into the IDLE on the Raspberry Pi can now be run and the lidar will gather the desired data and output it to the monitor.
+Plug the RaspberryPi into power and connect it to the monitor, mouse and keyboard using an HDMI cable and USB cables respectively. Once the RaspberryPi is booted up, let it check for any updates it may need and install those accordingly. Once the RaspberryPi is up to date, open the IDLE programming tool on the Pi. The code provided can be copied and pasted or manually typed to change how or what the lidar will output. At this stage, the lidar device driver can be plugged into the RaspberryPi using the micro USB cable. Once the driver is plugged in, the power light should be displayed on the driver. From here, the lidar’s ribbon connection can be used to connect the lidar to its driver. Once the lidar is connected, it will automatically start running. However, no data will be gathered or output until a program is run on the RaspberryPi. From here, all connection in the wiring schematic should be complete. The program which was either typed or pasted into the IDLE on the Raspberry Pi can now be run and the lidar will gather the desired data and output it to the monitor. The final construction is seen below:
+<img src="https://github.com/sschultz858/BAE305---Final-Project/blob/65f1dc3365f63e79cacdeb90b3f4db1a5a9544e7/BAE305_ProjectCircuitDrawing.png" width="1200">
+
 
 ### Assembling Test Dummy/Target:
 During the assembly process of the test dummy there are some important things to note. This test was designed to model an adult human in a seated position. For this specific test a human sized/shaped test dummy was used.
 
 <img src="https://github.com/sschultz858/BAE305---Final-Project/blob/65f1dc3365f63e79cacdeb90b3f4db1a5a9544e7/TestDummyPic.jpg" width="300">
 
-For any other desired tests personal design and research must be conducted. To assemble the human-like test dummy, some measurements to note: an average human torso length is approximately 19", the average height and width of a human head is approximately 8.5” and 6.5” respectively. Many materials can work to model the torso and head. It was found that the construction seen in the image above could be used to fit the criteria for these measurements. Once the desired size and shape of the test dummy is completed, different testing scenarios can be designed to recorded how the sensor reacts. For this example, scenarios such as bright light, dim light, light rain, slightly reflective clothing , and super reflective clothing were tested. Daylight and night can be tested using either outdoor conditions or indoor conditions - by turning lights on or off.
+It was necessary to use a trolley when conducting the experiment with the test dummy (filled with water) because having it on a platform with wheels increased ease of movement significantly.
+
+For any other desired tests personal design and research must be conducted. Some measurements to note for assembly of the test dummy: an average human torso length is approximately 19", the average height and width of a human head is approximately 8.5” and 6.5” respectively. Many materials can work to model the torso and head. It was found that the construction seen in the image above could be used to fit the criteria for these measurements. Once the desired size and shape of the test dummy is completed, different testing scenarios can be designed to recorded how the sensor reacts. For this example, scenarios such as bright light, dim light, light rain, slightly reflective clothing , and super reflective clothing were tested. Daylight and night can be tested using either outdoor conditions or indoor conditions - by turning lights on or off.
 
 <insert time lapse video here>
 
@@ -41,8 +48,17 @@ For the slightly reflective and super reflective clothing tests, items like alum
 
 <img src="https://github.com/sschultz858/BAE305---Final-Project/blob/65f1dc3365f63e79cacdeb90b3f4db1a5a9544e7/MirrorPic.jpg" width="300">
 
-Throughout these tests the data from the lidar can be monitored and recorded to show how the lidar reacted to the testing scenarios. 
+Throughout these tests the data from the lidar can be monitored and recorded to show how the lidar reacted to the testing scenarios.
 
+## Testing Procedures
+1. Connect RaspberryPi, lidar sensor, keyboard, mouse, and monitor.
+   - We did connected our RaspberryPi to the HDMI supported display screen, keyboard, mouse, and sensor.
+2. Set up the physical testing site.
+   - Using a tape measure, we measured three meters away from the wall and placed a 1 foot tall bucket at that distance. The Lidar sensor was placed on the bucket with the front of the sensor lying flush with the edge of the bucket, with the programmed origin perpendicular to the wall. Then using duct tape we placed a piece of tape on the floor from the front of the bucket to the previously measured portion of the wall. Again, using the tape measure and a marker, we marked the duct tape at significant values: 0.5, 1 , 1.5 , 2 , and 2.5 meters with reference to the sensor.
+3. Run a control.
+   - The python code was then run. A control test was conducted to test the accuracy of the sensor. The test dummy was rolled to each significant distance; the edge of the barrel was overtopping the measurement line. The calculated distance that the lidar was for angle 0 was recorded for each value into an excel file. Next, we tested the threshold of the danger distance set in our code where the program would print "stop". This ensured the functionality of the code.
+4. Run trials for each condition and record data.
+   - The test dummy was initially position at the wall and rolled toward the lidar slowly, until the code displayed “stop”. The calculated measurement was recorded. The test was then repeated the exact same with the addition of the mist bottle. As the test dummy is slowly rolled another individual sprayed mist in front of the lidar to mimic rain environment. The test was continued until the stop message was displayed, and the distance was recorded. 
+	The sprayed bottle was removed from the test, and a sheet of cardboard covered in aluminum foil was placed in front of the test dummy. The test was repeated to find where the lidar said distance that the dummy should be stopped and was recorded. 
+	The test dummy was rolled out of the way. The mirror was had the flat side facing toward the lidar, and the mirror was placed at a height where the lidar was pointed at the center of the mirror. The mirror had its face straight from top to bottom.  The mirror was then moved at various significant measurements. The distances were recorded along with the distances that the lidar calculated. The test was then repeated with the concave side instead of the flat side. The results were recorded.  
 
-
-![](https://github.com/sschultz858/BAE305---Final-Project/blob/main/BAE305_ProjectCircuitDrawing.png)
