@@ -27,6 +27,22 @@ During the assembly process of the test dummy there are some important things to
 
 <img src="https://github.com/sschultz858/BAE305---Final-Project/blob/65f1dc3365f63e79cacdeb90b3f4db1a5a9544e7/TestDummyPic.jpg" width="300">
 
-For any other desired tests personal design and research must be conducted. To assemble the human-like test dummy, some measurements to note: an average human torso length is approximately 19", the average height and width of a human head is approximately 8.5” and 6.5” respectively. Many materials can work to model the torso and head. It was found that the construction seen in the image above could be used to fit the criteria for these measurements. Once the desired size and shape of the test dummy is completed, different testing scenarios can be designed to recorded how the sensor reacts. For this example, scenarios such as bright light, dim light, light rain, slightly reflective clothing , and super reflective clothing were tested. Daylight and night can be tested using either outdoor conditions or indoor conditions - by turning lights on or off. Light rain is recommended to be tested indoors in a controlled environment since the equipment is not weather resistant. Light rain can be resembled by misting water droplets into the path of the laser from the lidar. For the slightly reflective and super reflective clothing tests, items like aluminum foil and mirrors can be placed on the side of the test dummy which is facing the Lidar. Throughout these tests the data from the lidar can be monitored and recorded to show how the lidar reacted to the testing scenarios. 
+For any other desired tests personal design and research must be conducted. To assemble the human-like test dummy, some measurements to note: an average human torso length is approximately 19", the average height and width of a human head is approximately 8.5” and 6.5” respectively. Many materials can work to model the torso and head. It was found that the construction seen in the image above could be used to fit the criteria for these measurements. Once the desired size and shape of the test dummy is completed, different testing scenarios can be designed to recorded how the sensor reacts. For this example, scenarios such as bright light, dim light, light rain, slightly reflective clothing , and super reflective clothing were tested. Daylight and night can be tested using either outdoor conditions or indoor conditions - by turning lights on or off.
+
+<insert time lapse video here>
+
+Light rain is recommended to be tested indoors in a controlled environment since the equipment is not weather resistant. Light rain can be resembled by misting water droplets into the path of the laser from the lidar.
+
+<img src="https://github.com/sschultz858/BAE305---Final-Project/blob/65f1dc3365f63e79cacdeb90b3f4db1a5a9544e7/MisterPic.jpg" width="300">
+
+For the slightly reflective and super reflective clothing tests, items like aluminum foil and mirrors can be placed on the side of the test dummy which is facing the Lidar. Seen below are the individual target materials (aluminum foil and mirror respectively), not as they were oriented during the experiment.
+
+<img src="https://github.com/sschultz858/BAE305---Final-Project/blob/65f1dc3365f63e79cacdeb90b3f4db1a5a9544e7/AluminumPic.jpg" width="300">
+
+<img src="https://github.com/sschultz858/BAE305---Final-Project/blob/65f1dc3365f63e79cacdeb90b3f4db1a5a9544e7/MirrorPic.jpg" width="300">
+
+Throughout these tests the data from the lidar can be monitored and recorded to show how the lidar reacted to the testing scenarios. 
+
+
 
 ![](https://github.com/sschultz858/BAE305---Final-Project/blob/main/BAE305_ProjectCircuitDrawing.png)
