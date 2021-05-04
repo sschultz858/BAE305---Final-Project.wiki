@@ -67,3 +67,6 @@ In our project, there were several variables that we chose in order to better ac
 One major way that our hardware was limited was the available stock. A group from a previous semester began a project similar to ours, so the funding and equipment was provided. We were limited to using the model of sensor and RaspberryPi bought. We were also extremely limited with our time and environmental resources. The only area we could accurately predict environmental conditions was inside a somewhat small classroom (~24x24ft). Our lighting and testing range (distance and angle) were the conditions that were affected most. Access to the materials tested was heavily influenced by availability; all of our varying materials were common household items. In our code, the classroom environment demanded that we make our ranges for both distance and angle somewhat small.
 
 With more funding and time, one could perform similar tests with a significantly more powerful sensor, increased amount of target materials and sizes, more environmental conditions (even testing outside with varying weather patterns and other factors), and wider range of both distance and angle.
+
+## Test Results
+### Control Results:
