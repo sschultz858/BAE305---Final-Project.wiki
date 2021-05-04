@@ -70,3 +70,10 @@ With more funding and time, one could perform similar tests with a significantly
 
 ## Test Results
 ### Control Results:
+<img src="https://github.com/sschultz858/BAE305---Final-Project/blob/13f11f98bd06236f380d4a06056bf0b8c7d7de44/Control%20Test%20Results.png" width="900">
+
+### Test Conditions:
+<img src="https://github.com/sschultz858/BAE305---Final-Project/blob/13f11f98bd06236f380d4a06056bf0b8c7d7de44/Figure%202%20Conditions.png" width="900">
+
+### Results:
+<img src="https://github.com/sschultz858/BAE305---Final-Project/blob/13f11f98bd06236f380d4a06056bf0b8c7d7de44/Test%20Results.png" width="900">
