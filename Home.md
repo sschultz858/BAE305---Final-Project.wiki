@@ -1,6 +1,11 @@
 # BAE305 Final Project - Autonomous Safety System: Determining Various Limitations of lidar Sensors
 Lindsey Campbell, John Mann, Samantha Schultz, Ben Shacklett
 
+## Project Overview Video
+Click the link below to view the video:
+
+https://drive.google.com/file/d/1KocY4k-lSZVaCZu_2zKtMyaCXENPycNH/view?usp=sharing
+
 ## Summary
 With an increasing popularity in autonomous machines (cars, drones, lawnmowers, vacuums, etc. …), it is crucial for us as engineers to understand how the safety systems of this technology work. Sensors act as the eyes and ears for the machines, so knowing the limitations and primary functions of the most common sensors has a lot of utility when designing such systems.
 
